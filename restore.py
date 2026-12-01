@@ -7,8 +7,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 NAME = "BlueAgent-history.bundle"
-EXPECTED_SIZE = 43_065_199
-EXPECTED_SHA256 = "013678ae5d3a9bf3b05ee09e9acf2b76f262402cfe696153a83ba19f4d6d8fa0"
+EXPECTED_SIZE = 43_069_749
+EXPECTED_SHA256 = "6b0ec6b7b068e3cbc9f793274a0eb5712360080248e8759e2a84ea06d07efaa1"
 
 
 def main():

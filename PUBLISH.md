@@ -1,14 +1,9 @@
-# Publishing the audited Git history
+# Publishing the technical r2 source
 
-The complete 58-commit research checkout and its tags are in the [verified source distribution](https://github.com/Raavvaa/BlueAgent/tree/eb56c9bc250af361b114b5b28e31692db494b761). Its restored HEAD is `123b307ae1e051d46740e6fdaae4eb33590513de`. An additional documentation commit on GitHub main links the public distribution. This small incremental bundle joins that documentation to the archived sources and keeps the original commit IDs.
+The single distribution restore in [README.md](README.md) produces the complete audited project at `5e7da548d025a969f3ca8821dbf4a873f96c4585`, including tag `technical-audit-2026-12-01.2`, the source and its original history. The SHA-256 of the resulting bundle is `6b0ec6b7b068e3cbc9f793274a0eb5712360080248e8759e2a84ea06d07efaa1`. This is the same complete bundle included in the r2 technical release ZIP.
 
-From a full restored checkout, run the commands below with the path of this distribution checkout. Both the restored archive and this directory are needed. The signer-in must own Raavvaa/BlueAgent. The bundle SHA-256 is `d749f66bdd0b307c52511c8ee843b93f378f3eb9cc59ec9d35e3bdc177fc21a7`.
+The release retains the earlier GitHub main commit `75855a608a65aea5e27dd9d325b149993a7cf38f` as an ancestor. For a native publication, follow `docs/PUBLISH.md` in the restored project with owner-authorized Git push credentials. Fetch the current main and inspect any later changes before a fast-forward push. The later link-only GitHub main commit `22d4e958885d8e21a623966fb74fb9cffba7a80c` was published after this bundle. To promote the source to main, reconcile both histories before pushing.
 
-```sh
-git bundle verify ../distribution/publish-ready.bundle
-git fetch ../distribution/publish-ready.bundle refs/heads/publication/with-public-readme:refs/heads/publication/with-public-readme
-git switch publication/with-public-readme
-git rev-parse HEAD
-```
+[The original r1 distribution](https://github.com/Raavvaa/BlueAgent/tree/eb56c9bc250af361b114b5b28e31692db494b761) and [the intermediate documentation join](https://github.com/Raavvaa/BlueAgent/tree/77459dc71590eea5384489921a40f76053cca3e6) remain available at their immutable commits. Their assembly instructions and additional join bundle apply to those versions.
 
-Expected publication HEAD: `b3a65b3a001bf24ff85f63a8a3f0f7af5eb3fbb4`. This tree differs from the audited release only in README.md and docs/PUBLICATION_STATUS.md. Follow docs/PUBLISH.md after authenticating with GitHub CLI as Raavvaa. Fetch the current GitHub main first and verify it is an ancestor of the publication HEAD. Stop on divergence and inspect the new work. The release tag stays on the audited revision.
+The companion PDF records checks performed before the r2 CI lint correction. Each [GitHub Actions run](https://github.com/Raavvaa/BlueAgent/actions) identifies its own commit and check result.

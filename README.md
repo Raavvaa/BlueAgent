@@ -20,12 +20,12 @@ If you downloaded the ZIP, extract it. From its directory run `python restore.py
 
 | Release record | Value |
 | --- | --- |
-| Audited project commit | `123b307ae1e051d46740e6fdaae4eb33590513de` |
-| Release tag in the restored project | `technical-audit-2026-12-01.1` |
-| Preserved history | 58 reachable commits and 13 tags |
-| Git bundle size | 43,065,199 bytes |
-| Git bundle SHA-256 | `013678ae5d3a9bf3b05ee09e9acf2b76f262402cfe696153a83ba19f4d6d8fa0` |
+| Audited project commit | `5e7da548d025a969f3ca8821dbf4a873f96c4585` |
+| Release tag in the restored project | `technical-audit-2026-12-01.2` |
+| Preserved history | 61 reachable commits and 14 tags |
+| Git bundle size | 43,069,749 bytes |
+| Git bundle SHA-256 | `6b0ec6b7b068e3cbc9f793274a0eb5712360080248e8759e2a84ea06d07efaa1` |
 
 The branch SHA identifies this download package. Restoring it makes the original project commit IDs and release tags available locally. The HTTP experiment and the deterministic staging-repair experiment have separate evidence under `docs/release-audit/` in the restored source. The website's motion scenes illustrate those experiments.
 
-[Технический аудит на русском (PDF)](./BlueAgent-Audit-RU.pdf)
+The r2 source includes the CI lint correction. The [Russian audit PDF](./BlueAgent-Audit-RU.pdf) describes the earlier audit and predates this correction. [Current run status](https://github.com/Raavvaa/BlueAgent/actions) · [Publication notes and earlier distributions](PUBLISH.md).
