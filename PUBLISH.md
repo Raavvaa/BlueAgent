@@ -7,3 +7,17 @@ The release retains the earlier GitHub main commit `75855a608a65aea5e27dd9d325b1
 [The original r1 distribution](https://github.com/Raavvaa/BlueAgent/tree/eb56c9bc250af361b114b5b28e31692db494b761) and [the intermediate documentation join](https://github.com/Raavvaa/BlueAgent/tree/77459dc71590eea5384489921a40f76053cca3e6) remain available at their immutable commits. Their assembly instructions and additional join bundle apply to those versions.
 
 The companion PDF records checks performed before the r2 CI lint correction. Each [GitHub Actions run](https://github.com/Raavvaa/BlueAgent/actions) identifies its own commit and check result.
+
+## Join the observed GitHub introduction for a native push
+
+The optional 1,237-byte `publish-ready.bundle` contains the publication merge `a7e30796aa86cc5f628f089b4d970bec8f4ca6d3`. Start with the standard r2 restore. Use the paths produced by the README commands, from their original parent directory:
+
+```sh
+python -c "import hashlib,pathlib,sys; p=pathlib.Path('blueagent-distribution/publish-ready.bundle'); sys.exit(0 if hashlib.sha256(p.read_bytes()).hexdigest()=='a86d7ef525d213ead9adee154a44323e19d20658e865c23e60ad1d2e8f17cb34' else 'Checksum mismatch')" &&
+git -C BlueAgent-release bundle verify ../blueagent-distribution/publish-ready.bundle &&
+git -C BlueAgent-release fetch ../blueagent-distribution/publish-ready.bundle refs/heads/publication/verified-r2:refs/heads/publication/verified-r2 &&
+git -C BlueAgent-release switch publication/verified-r2 &&
+git -C BlueAgent-release rev-parse HEAD
+```
+
+Compared with the r2 release tag, this merge changes one line in README.md. Its parents preserve the audited source and the public introduction. The recorded main tip `22d4e958885d8e21a623966fb74fb9cffba7a80c` is an ancestor. Check for subsequent changes to main before an authenticated fast-forward push. The complete r2 bundle, its tag and checksums still identify the audited release.
