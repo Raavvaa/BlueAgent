@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-01T21:18:33.724721+00:00",
+  "url": "https://github.com/Raavvaa/BlueAgent/archive/9b17b54f71989cee506064cb294fd14cf0237735.zip",
+  "http_status": 200,
+  "mime": "application/zip",
+  "size": 43135698,
+  "sha256": "83736851a910dd8d560e9991081979dc62186cd980bb73aa502e34ce469ccbe4",
+  "bundle_sha256": "6b0ec6b7b068e3cbc9f793274a0eb5712360080248e8759e2a84ea06d07efaa1",
+  "archive_crc_passed": true,
+  "parts": 30,
+  "dist_commit": "9b17b54f71989cee506064cb294fd14cf0237735",
+  "source_commit": "5e7da548d025a969f3ca8821dbf4a873f96c4585",
+  "tag": "technical-audit-2026-12-01.2",
+  "anonymous_git_clone": "PASS",
+  "documented_restore": "PASS",
+  "git_fsck_full_strict_exit_code": 0,
+  "reachable_commits": 61,
+  "tags": 14,
+  "bridge_tip": "a7e30796aa86cc5f628f089b4d970bec8f4ca6d3",
+  "bridge_sha256": "a86d7ef525d213ead9adee154a44323e19d20658e865c23e60ad1d2e8f17cb34",
+  "publication_main_ancestor": "22d4e958885d8e21a623966fb74fb9cffba7a80c",
+  "historic_pdf_sha256": "b7b0bc35d894805dc5b5841db558eece6d54c5f0c5170142e221cb570af01ba6"
+}

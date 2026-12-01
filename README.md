@@ -29,3 +29,5 @@ If you downloaded the ZIP, extract it. From its directory run `python restore.py
 The branch SHA identifies this download package. Restoring it makes the original project commit IDs and release tags available locally. The HTTP experiment and the deterministic staging-repair experiment have separate evidence under `docs/release-audit/` in the restored source. The website's motion scenes illustrate those experiments.
 
 The r2 source includes the CI lint correction. The [Russian audit PDF](./BlueAgent-Audit-RU.pdf) describes the earlier audit and predates this correction. [Current run status](https://github.com/Raavvaa/BlueAgent/actions) · [Publication notes and earlier distributions](PUBLISH.md).
+
+[Final technical audit in Russian](BlueAgent-Final-Audit-RU.pdf) · [Hosted verification run](https://github.com/Raavvaa/BlueAgent/actions/runs/46747202793) · [Anonymous restoration receipt](public-history-receipt.json)
