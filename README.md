@@ -2,7 +2,7 @@
 
 BlueAgent is an early-stage research project led by Ravil Ismailov. It investigates how a web service can keep serving ordinary visitors during a burst of requests and how a local repair can be verified before anyone relies on it.
 
-[Interactive site](https://blueagent-ravil-ismailov.eeewedfwef.chatgpt.site/) · [Download the source and Git history](https://github.com/Raavvaa/BlueAgent/archive/eb56c9bc250af361b114b5b28e31692db494b761.zip) · [Restore the project](https://github.com/Raavvaa/BlueAgent/tree/eb56c9bc250af361b114b5b28e31692db494b761) · [Technical audit in Russian](https://github.com/Raavvaa/BlueAgent/blob/eb56c9bc250af361b114b5b28e31692db494b761/BlueAgent-Audit-RU.pdf)
+[Interactive site](https://blueagent-ravil-ismailov.eeewedfwef.chatgpt.site/) · [Download the source and Git history](https://github.com/Raavvaa/BlueAgent/archive/refs/heads/distribution/history-2026-12-01.zip) · [Restore the project](https://github.com/Raavvaa/BlueAgent/tree/distribution/history-2026-12-01) · [Technical audit in Russian](https://github.com/Raavvaa/BlueAgent/blob/eb56c9bc250af361b114b5b28e31692db494b761/BlueAgent-Audit-RU.pdf)
 
 ![Cutaway of the server used to illustrate HTTP admission control](https://blueagent-ravil-ismailov.eeewedfwef.chatgpt.site/assets/inside-cover.jpg)
 
@@ -30,7 +30,7 @@ A deterministic advisor selected a reviewed configuration change for a staging c
 
 ## Installation and reproducibility
 
-For a quick review on Python 3.11 or later, use the [small offline research kit](releases/README.md). For all source files, tests, raw results, website and original history, download the [verified distribution](https://github.com/Raavvaa/BlueAgent/tree/eb56c9bc250af361b114b5b28e31692db494b761) and follow its restore command. The audited source resolves to **`123b307ae1e051d46740e6fdaae4eb33590513de`**, with 58 commits, 13 tags and 1,058 tracked files. This GitHub landing branch contains selected modules. The distribution contains the complete Git checkout.
+For a quick review on Python 3.11 or later, use the [small offline research kit](releases/README.md). For all source files, tests, raw results, website and original history, download the [verified distribution](https://github.com/Raavvaa/BlueAgent/tree/distribution/history-2026-12-01) and follow its restore command. The distribution README identifies the source commit and release tag, and its checksums allow you to verify the files and recover the original Git history. This GitHub landing branch contains selected modules. The distribution contains the complete Git checkout.
 
 From the restored repository root:
 
