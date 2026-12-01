@@ -1,21 +1,31 @@
-# BlueAgent — Autonomous Self-Healing Cyber Defense
+# BlueAgent · verified technical release
 
-BlueAgent is an AI-assisted research project led by Ravil Ismailov. It asks how a web service can stay available under excessive HTTP load and how a proposed repair to a staging copy can be verified.
+Download the original project and its Git history from this distribution of the audited release. It includes the HTTP-defense sources, trained autoencoder, recorded experiments, staging repair, frozen website, screenshots and tests.
 
-[Explore the interactive lab](https://blueagent-ravil-ismailov.eeewedfwef.chatgpt.site/?lang=en) · [Download the reproducible research kit](https://blueagent-ravil-ismailov.eeewedfwef.chatgpt.site/downloads/BlueAgent-Research-Kit.zip) · [Read the English brief](https://blueagent-ravil-ismailov.eeewedfwef.chatgpt.site/downloads/BlueAgent-Brief-EN.pdf) · [Краткий обзор на русском](https://blueagent-ravil-ismailov.eeewedfwef.chatgpt.site/downloads/BlueAgent-Brief-RU.pdf)
+[Download this distribution as one ZIP](https://github.com/Raavvaa/BlueAgent/archive/refs/heads/distribution/history-2026-12-01.zip) · [Open the demonstration](https://blueagent-ravil-ismailov.eeewedfwef.chatgpt.site/) · [Research kit](https://github.com/Raavvaa/BlueAgent/tree/main/releases)
 
-![BlueAgent server cutaway](https://blueagent-ravil-ismailov.eeewedfwef.chatgpt.site/assets/inside-cover.jpg)
+## Restore the original repository
 
-### HTTP Web Defense
+In a new directory on a machine with Git and Python 3, paste this command. The Python script joins 30 bounded files using only the standard library. It checks each SHA-256 and the complete bundle before writing the output.
 
-A CPU autoencoder evaluates numerical behavior in client–route windows. A separate policy checks whether a short-lived restriction is justified. Across 48 recorded local runs, static rules admitted 1,048 of 1,194 attempts to the application. Adding the model admitted 922. Ordinary completions went from 630/630 to 629/630. An ordinary recovery request received HTTP 429. [Explore the individual runs](https://blueagent-ravil-ismailov.eeewedfwef.chatgpt.site/orbit/)
+```sh
+git clone --depth 1 --single-branch --branch distribution/history-2026-12-01 https://github.com/Raavvaa/BlueAgent.git blueagent-distribution &&
+python blueagent-distribution/restore.py &&
+git clone blueagent-distribution/BlueAgent-history.bundle BlueAgent-release &&
+git -C BlueAgent-release fsck --full --strict &&
+git -C BlueAgent-release rev-parse HEAD
+```
 
-### Self-Healing
+If you downloaded the ZIP, extract it. From its directory run `python restore.py`, then `git clone BlueAgent-history.bundle ../BlueAgent-release`. Open the restored project's README for the tested installation commands.
 
-A separate experiment used a deterministic advisor to close an exposed synthetic diagnostic route in a staging copy. A fixed replay verified the result, two control routes stayed available and rollback restored the original file digest. The temporary directory shares the host operating system. LLM inference was not run in this fixture. [Read the recorded repair](https://blueagent-ravil-ismailov.eeewedfwef.chatgpt.site/casebook/)
+| Release record | Value |
+| --- | --- |
+| Audited project commit | `123b307ae1e051d46740e6fdaae4eb33590513de` |
+| Release tag in the restored project | `technical-audit-2026-12-01.1` |
+| Preserved history | 58 reachable commits and 13 tags |
+| Git bundle size | 43,065,199 bytes |
+| Git bundle SHA-256 | `013678ae5d3a9bf3b05ee09e9acf2b76f262402cfe696153a83ba19f4d6d8fa0` |
 
-### Scope and source availability
+The branch SHA identifies this download package. Restoring it makes the original project commit IDs and release tags available locally. The HTTP experiment and the deterministic staging-repair experiment have separate evidence under `docs/release-audit/` in the restored source. The website's motion scenes illustrate those experiments.
 
-The downloadable research kit includes source, weights and selected recorded traces. The interactive hardware is an illustration of software behavior. These experiments do not establish production DDoS protection or an independent human security audit. Code, testing, visuals and documentation were created with substantial AI assistance.
-
-This GitHub entry links the public materials. The audited project’s original Git history is packaged separately for publication. The local release and remote Git history are tracked independently.
+[Технический аудит на русском (PDF)](./BlueAgent-Audit-RU.pdf)
